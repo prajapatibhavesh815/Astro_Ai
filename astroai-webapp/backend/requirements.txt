@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-dotenv
+pydantic
+pydantic-settings
+pyjwt
+passlib
+python-multipart
+bcrypt
+email-validator
+requests
+huggingface-hub
